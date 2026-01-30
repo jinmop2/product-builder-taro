@@ -1,32 +1,44 @@
-# Blueprint: Interactive Web Application
+# Tarot Card Reading Website
 
-## 1. Project Overview
+This document outlines the plan and progress for creating a tarot card reading website.
 
-This project aims to build a modern, interactive, and visually appealing single-page web application. It will showcase modern web development techniques, including the use of Web Components for modular UI, advanced CSS for styling and animations, and dynamic JavaScript for user interaction. The application will be designed with a clean, intuitive user interface and will be fully responsive.
+## Overview
 
-## 2. Current State (v0.2)
+The goal is to create a web application that allows users to draw tarot cards and receive interpretations. The application will be built using HTML, CSS, and JavaScript, with a focus on a modern, visually appealing, and interactive user experience.
 
-The application has been updated to use a reusable Web Component for the header, improving modularity.
+## Features
 
-### Features & Design:
+*   **Card Deck:** A full 78-card tarot deck with images and meanings.
+*   **Card Spreads:** The ability to perform different types of readings (e.g., single card, three-card spread).
+*   **Interactive Experience:** Animations and effects to make the card drawing and revealing process engaging.
+*   **Responsive Design:** The website will be usable on both desktop and mobile devices.
 
-*   **HTML (`index.html`):** The static `<h1>` has been replaced with a custom `<app-header>` element.
-*   **CSS (`style.css`):** Global styles remain, including the animated gradient background.
-*   **Web Components (`components/AppHeader.js`):**
-    *   A reusable `<app-header>` component has been created.
-    *   It uses Shadow DOM for encapsulation and displays a title passed via an attribute.
-*   **JavaScript (`main.js`):** Now imports the `AppHeader.js` module to register the custom element.
+## Completed Tasks
 
-## 3. Development Plan
+### Add All Card Meanings
+*   **Status:** Completed
+*   **Steps:**
+    1.  Add meanings for all 78 tarot cards to the `tarot-data.js` file.
 
-The next steps will focus on building out the main content area and enhancing interactivity.
+### Add Card Meanings and Spread Title
+*   **Status:** Completed
+*   **Steps:**
+    1.  Add a title to the card spread.
+    2.  Add card meanings to the `tarot-data.js` file for the first 5 cards.
+    3.  Display the card meanings in the `<tarot-card>` component.
 
-*   **Step 1: Create a Reusable Header Component. (✓ Completed)**
+### Web Component Implementation
+*   **Status:** Completed
+*   **Steps:**
+    1.  Create a `<tarot-card>` web component to display a single card with its image and information.
+    2.  Integrate the new component into the application.
 
-*   **Step 2: Design an Interactive Main Content Area.**
-    *   **Action:** Create a new Web Component, `<main-card>`, to serve as the primary container for interactive content.
-    *   **Details:** This component will have a modern card-style design, featuring a semi-transparent background, rounded corners, and a subtle drop shadow to create a "lifted" effect. It will use `<slot>` elements to allow for flexible content injection.
-
-*   **Step 3: Enhance Visuals and Interactivity.**
-    *   **Action:** Refine the global CSS and add interactive elements inside the `<main-card>`.
-    *   **Details:** Introduce more sophisticated styling, including textures and interactive effects for buttons or other controls that will be added later.
+### Initial Setup
+*   **Status:** Completed
+*   **Steps:**
+    1.  Create `blueprint.md` to track the project.
+    2.  Create a `tarot-data.js` file with a sample of tarot card data (names, images, meanings).
+    3.  Find or create placeholder images for the tarot cards.
+    4.  Update `index.html` with the basic structure for the tarot reading app.
+    5.  Update `style.css` with initial styling.
+    6.  Update `main.js` with core logic for drawing and displaying cards.

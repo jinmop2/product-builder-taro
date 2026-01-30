@@ -3,13 +3,22 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Web App</title>
+    <title>Taro</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <app-header title="My Web App"></app-header>
+    <app-header title="Taro"></app-header>
 
-    <script src="main.js"></script>
+    <main>
+        <h1>Taro Card Reading</h1>
+        <button id="draw-cards-btn">Draw Cards</button>
+        <div id="spread-title"></div>
+        <div id="card-container"></div>
+    </main>
+
+    <script type="module" src="main.js"></script>
     <script type="module" src="components/AppHeader.js"></script>
+    <script type="module" src="components/TarotCard.js"></script>
+    <script type="module" src="tarot-data.js"></script>
 </body>
 </html>
